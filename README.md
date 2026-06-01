@@ -1,24 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Nexlify Admin
+
+Nexlify Admin is a modern Next.js admin dashboard built with React 19, Tailwind CSS, Recharts, and Radix UI components.
 
 ## Getting Started
 
-First, run the development server:
+Install dependencies first:
+
+```bash
+npm install
+```
+
+Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
+
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+
+## Scripts
+
+- `npm run dev` — start development server
+- `npm run build` — build for production
+- `npm run start` — start production server
+- `npm run lint -- --ext .js,.jsx,.ts,.tsx .` — run ESLint checks
+- `npm audit --audit-level=moderate` — check for known vulnerabilities
+
+## CI
+
+A GitHub Actions workflow is configured in `.github/workflows/ci.yml` to install dependencies, run lint, audit, and build on push and pull request.
 
 ## Learn More
 
